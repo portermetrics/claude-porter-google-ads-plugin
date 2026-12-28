@@ -1,0 +1,28 @@
+{
+  "name": "porter-google-ads",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-google-ads",
+      "displayName": "Google Ads by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Find which Google Ads campaigns drove a change in cost per conversion. Compare PPC spend, clicks and conversions across two periods.",
+      "category": "marketing",
+      "tags": [
+        "google-ads",
+        "ppc",
+        "conversions",
+        "cost-per-conversion",
+        "advertising",
+        "ad-campaigns"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-google-ads-plugin"
+    }
+  ]
+}
