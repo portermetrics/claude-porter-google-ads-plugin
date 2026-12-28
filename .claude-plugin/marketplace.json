@@ -22,7 +22,8 @@
         "ad-campaigns"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-google-ads-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-google-ads-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
