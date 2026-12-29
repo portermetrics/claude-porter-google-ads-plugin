@@ -30,21 +30,17 @@ the ref as it comes.
   `Account Name (CHILD_ID) - Managed by MANAGER_ID` — the **MANAGER_ID is the
   MCC**, the CHILD_ID is what you want.
 - Or check directly: `execute_action(action="google_ads.customer_verify_is_manager", …)` /
-  `execute_action(action="google_ads.customer_get", …)` → `customer.manager = true`
+  `read_action(action="google_ads.customer_get", …)` → `customer.manager = true`
   means it's an MCC (don't use it as `customer_id`).
 
 ### How to find a child account
-Run `list_accounts()` with `customer_id` =
-the MCC (and the MCC as `login-customer-id`). It returns the accounts under the
-manager. Pick one with `customer_client.manager = false` (and `status = ENABLED`) —
-that's an ad-serving child. Filter with
-`conditions: "customer_client.manager = false AND customer_client.status = ENABLED"`.
+Run `list_accounts(connector="google-ads")`. The accounts under the manager show
+`Managed by MANAGER_ID`: ask the user which one.
 
 ### Recovering from the error
 If a write failed with a manager-account or permission error: don't retry the same
-way. Call `list_accounts()` on the MCC,
-choose a child, and retry the create with `customer_id` = that child and
-`login-customer-id` = the MCC — on **every** step of the chain
+way. Take the child from
+`list_accounts(connector="google-ads")` and retry the create with its `account_id` — on **every** step of the chain
 (budget/campaign/adgroup/ad).
 
 ### When there's genuinely no workaround
