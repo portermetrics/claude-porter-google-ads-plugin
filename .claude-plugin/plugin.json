@@ -1,7 +1,7 @@
 {
   "name": "porter-google-ads",
   "displayName": "Google Ads by Porter Metrics",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "license": "LicenseRef-Proprietary",
   "description": "Find which Google Ads campaigns drove a change in cost per conversion. Compare PPC spend, clicks and conversions across two periods.",
   "author": {
